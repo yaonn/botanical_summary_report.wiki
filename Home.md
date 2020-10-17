@@ -1,5 +1,5 @@
 Welcome to the botanical_summary_report wiki!
-<pre>
+<textarea>
 <ul class="graph-diagram-markup" data-internal-scale="1" data-external-scale="1">
   <li class="node" data-node-id="0" data-x="-199.18676280975342" data-y="-91.31959295272827">
     <span class="caption">PlantFamily</span><dl class="properties"><dt>botanicParentCode</dt><dd>String!</dd><dt>familyName</dt><dd>String! Unique</dd></dl></li>
@@ -36,4 +36,4 @@ Welcome to the botanical_summary_report wiki!
     <span class="type">found_in</span>
   </li>
 </ul>
-</pre>
+</textarea>
